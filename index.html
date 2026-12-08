@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuoCal</title>
+<style>
+:root { color-scheme: dark; --ink:#eef0ff; --soft:#a9add0; --accent:#8e7bff; --cyan:#3fc8ff; --card:#1b1f3d; }
+* { box-sizing: border-box; }
+body { margin:0; font:17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+  color:var(--ink); background:linear-gradient(160deg,#1d1a44 0%,#0b0d1c 70%); min-height:100vh; }
+main { max-width:720px; margin:0 auto; padding:56px 24px 80px; }
+header { display:flex; align-items:center; gap:16px; margin-bottom:32px; }
+header .icon { width:72px; height:72px; border-radius:18px; }
+h1 { font-size:2.2rem; margin:0; letter-spacing:-0.02em; }
+h2 { font-size:1.25rem; margin:36px 0 8px; }
+p, li { color:var(--soft); }
+strong { color:var(--ink); }
+a { color:var(--cyan); }
+.tag { color:var(--accent); font-weight:600; margin:2px 0 0; }
+.card { background:var(--card); border:1px solid #ffffff14; border-radius:18px; padding:20px 24px; margin:24px 0; }
+footer { margin-top:48px; font-size:0.9rem; color:var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DuoCal app icon"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#8e7bff"/><stop offset="1" stop-color="#3fc8ff"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="#15143a"/><rect x="19" y="22" width="62" height="58" rx="10" fill="#23284a"/><path d="M19 32a10 10 0 0 1 10-10h42a10 10 0 0 1 10 10v7H19z" fill="url(#g)"/><rect x="33" y="16" width="5" height="12" rx="2.5" fill="#2e3460"/><rect x="62" y="16" width="5" height="12" rx="2.5" fill="#2e3460"/><g fill="#ffffff" fill-opacity=".1"><rect x="25.0" y="45.0" width="9" height="9" rx="2.5"/><rect x="38.5" y="45.0" width="9" height="9" rx="2.5"/><rect x="52.0" y="45.0" width="9" height="9" rx="2.5"/><rect x="65.5" y="45.0" width="9" height="9" rx="2.5"/><rect x="25.0" y="56.5" width="9" height="9" rx="2.5"/><rect x="38.5" y="56.5" width="9" height="9" rx="2.5"/><rect x="65.5" y="56.5" width="9" height="9" rx="2.5"/><rect x="25.0" y="68.0" width="9" height="9" rx="2.5"/><rect x="38.5" y="68.0" width="9" height="9" rx="2.5"/><rect x="52.0" y="68.0" width="9" height="9" rx="2.5"/><rect x="65.5" y="68.0" width="9" height="9" rx="2.5"/></g><rect x="52" y="56.5" width="9" height="9" rx="2.5" fill="url(#g)"/><rect x="49" y="39" width="2" height="41" fill="#0f1126"/></svg>
+    <div>
+      <h1>DuoCal</h1>
+      <p class="tag">A Google Calendar app for the foldable iPhone</p>
+    </div>
+  </header>
+
+  <p>DuoCal is a personal calendar app for iPhone, designed for the iPhone Duo. It shows your
+  Google Calendar on the outer screen when the phone is closed, and spreads out across both
+  pages when it's open: the month on one side, your day, 3 days, week or schedule on the other.</p>
+
+  <div class="card">
+    <p><strong>What it does</strong></p>
+    <ul>
+      <li>Shows and edits events in your Google Calendar.</li>
+      <li>Sends reminders on your iPhone using your Google reminder settings.</li>
+      <li>Keeps your place when you fold or unfold the phone.</li>
+    </ul>
+  </div>
+
+  <h2>Google sign-in</h2>
+  <p>DuoCal asks for access to your Google Calendar so it can show, create, change and delete
+  your events. It talks directly to Google from your iPhone. There is no DuoCal server, and
+  your calendar data is never sent anywhere else.</p>
+
+  <p>Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>DuoCal is an independent app and is not made or endorsed by Google or Apple.</footer>
+</main>
+</body>
+</html>
